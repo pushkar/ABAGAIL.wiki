@@ -6,3 +6,7 @@ To compile and run
     ant
     java -cp ABAGAIL.jar opt.test.XORTest
     java -cp ABAGAIL.jar opt.test.TravelingSalesmanTest 
+
+To run the Abalone example
+
+    java -cp ABAGAIL.jar opt.test.AbaloneTest
