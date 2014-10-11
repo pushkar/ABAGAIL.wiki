@@ -7,6 +7,11 @@ To compile and run
     java -cp ABAGAIL.jar opt.test.XORTest
     java -cp ABAGAIL.jar opt.test.TravelingSalesmanTest
 
+To generate javadoc documentation
+
+    cd ABAGAIL
+    ant javadoc
+
 To run the Abalone example
 
     java -cp ABAGAIL.jar opt.test.AbaloneTest
