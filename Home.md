@@ -9,7 +9,6 @@ To compile and run
 
 To generate javadoc documentation
 
-    cd ABAGAIL
     ant javadoc
 
 To run the Abalone example
