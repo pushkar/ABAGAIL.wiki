@@ -7,17 +7,15 @@ To compile and run
     java -cp ABAGAIL.jar opt.test.XORTest
     java -cp ABAGAIL.jar opt.test.TravelingSalesmanTest
 
-To generate javadoc documentation: 
+To generate javadoc documentation:  
 
-Only if you are using ant version 1.9.4 or later, you should add 
+    ant javadoc
+
+Note that for ant versions 1.9.3 or earlier, you need to remove 
 
     additionalparam="subpackages" 
 
-to the javadoc target tag.  
-
-Then at the command line, run (should work for all versions of ant):
-
-    ant javadoc
+from the javadoc target tag. 
 
 To run the Abalone example
 
